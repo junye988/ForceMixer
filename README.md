@@ -93,3 +93,17 @@ The files under `model/` use package-relative imports and generic module names. 
 ```bash
 python demo_train.py --config config/default.yaml --check
 ```
+
+## Data Availability
+
+The datasets used in the ForceMixer experiments are available from their original providers:
+
+- [PTB-XL](https://physionet.org/content/ptb-xl/1.0.3/)
+- [NinaPro DB1](https://ninapro.hevs.ch/instructions/DB1.html)
+- [CHB-MIT Scalp EEG Database](https://physionet.org/content/chbmit/1.0.0/)
+- [Haaglanden Medisch Centrum Sleep Staging Database (HMC)](https://physionet.org/content/hmc-sleep-staging/1.1/)
+- [ISRUC-Sleep, Cohort III (ISRUC-S3)](https://sleeptight.isr.uc.pt/?page_id=48)
+- [Temple University Hospital Abnormal EEG Corpus (TUAB)](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/index.shtml) (access request required)
+- [Chapman-Shaoxing-Ningbo ECG Database](https://physionet.org/content/ecg-arrhythmia/1.0.0/)
+
+The datasets are not redistributed in this repository. Please follow the license and access requirements specified by each provider. Dataset-specific preprocessing scripts included in this repository are located under `preprocessings/`.
