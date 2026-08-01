@@ -1,0 +1,71 @@
+seed: 42
+device: auto
+
+data:
+  path: hmc_processed_100hz
+  batch_size: 64
+  eval_batch_size: 128
+  num_workers: 0
+  pin_memory: true
+  use_balanced_sampler: true
+  balanced_sampler_power: 1.0
+  check_finite: true
+
+model:
+  num_classes: 5
+  patch_size: 100
+  patch_stride: 100
+  max_tokens: 0
+  d_model: 256
+  n_heads: 8
+  n_layers: 12
+  d_ff: 512
+  q_dim: 64
+  c_dim: 64
+  social_steps: 32
+  dt: 0.25
+  dropout: 0.1
+  variant: closed_form
+  pad_to_full_patch: true
+  normalize_patch: false
+  value_bypass_init: 0.00
+  value_bypass_dropout: 0.0
+  pool_query_init_std: 0.02
+  pool_head_dropout: 0.1
+  use_drive: true
+  use_attraction: true
+  use_repulsion: true
+  use_damping: true
+  use_boundary_force: false
+  confidence_quantile: 0.30
+  confidence_temperature: 0.08
+  symmetric_confidence: true
+  distance_quantile: 0.15
+  radius_gamma: 1.0
+  redundancy_radius_scale: 0.75
+  decay_beta: 0.50
+  repulsion_chunk_size: 64
+  collect_dynamics: false
+  enable_energy_loss: false
+  enable_crowd_loss: false
+  enable_damp_loss: false
+  enable_radius_loss: false
+  lambda_energy: 0.0
+  lambda_crowd: 0.0
+  lambda_damp: 0.0
+  lambda_radius: 0.0
+
+training:
+  max_epochs: 10
+  lr: 0.0006
+  weight_decay: 0.001
+  betas: [0.9, 0.99]
+  eta_min_ratio: 0.03
+  grad_clip: 1.0
+  label_smoothing: 0.05
+  selection_metric: macro_f1
+  early_stop_patience: 10
+  early_stop_min_delta: 0.0
+  deterministic: true
+  output_dir: outputs/hmc_demo
+

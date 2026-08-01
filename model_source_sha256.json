@@ -1,0 +1,15 @@
+{
+  "entrypoint": "model.EEGPatchSocialForceGatedValueQueryPoolClassifier",
+  "source_entrypoint": "models.eeg_patch_socialforce_gated_value_query_pool_model.EEGPatchSocialForceGatedValueQueryPoolClassifier",
+  "source_files": {
+    "models/eeg_patch_socialforce_model.py": "2bf0a7442e0bbe26f5efc18a11377453e9b55028959cc8ff0ec7b8b729ad3463",
+    "models/eeg_patch_socialforce_gated_value_query_pool_model.py": "2203b62e4ffb2fb13a3bc5f1a162f1e10518fc5fa154276f8d038440ee0d41cd",
+    "layers/socialforce_layers.py": "9abb74595d1f452a4ad5552cbd657400eff4498b492cb5f6106bed40364a3e38"
+  },
+  "files": {
+    "model/__init__.py": "d615838ffb26436510a5ccf8bd737af1ad8c0b7da639bbdb13db0b7f636503ec",
+    "model/model.py": "617e27fb31e9d8c4aa0a47abc01a6ae4db7a7f8ea560c36b2e9edb7ff4a568e1",
+    "model/tokenizer.py": "f4858500e1e280eeb08f1b000e5b9ed5e5228e6c88390a839cf201f999d794be",
+    "model/layers.py": "9abb74595d1f452a4ad5552cbd657400eff4498b492cb5f6106bed40364a3e38"
+  }
+}
